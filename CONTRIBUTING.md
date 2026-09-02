@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for looking. This is the org-wide baseline for `capy-base`; a repository that
+Thanks for looking. This is the org-wide baseline for `capydatabase`; a repository that
 publishes its own `CONTRIBUTING.md` overrides this one.
 
 ## What takes outside contributions
@@ -10,8 +10,8 @@ source. The parts we intend to be genuinely useful on their own are not:
 
 | Repository | What lands well |
 |---|---|
-| [`capyrls`](https://github.com/capy-base/capyrls) | Supabase RLS constructs we don't convert yet, faithfulness fixes, test cases from real policy sets |
-| [`capydbclient`](https://github.com/capy-base/capydbclient) | Bug fixes; the API surface itself is generated from the control plane spec |
+| [`capyrls`](https://github.com/capydatabase/capyrls) | Supabase RLS constructs we don't convert yet, faithfulness fixes, test cases from real policy sets |
+| [`capydbclient`](https://github.com/capydatabase/capydbclient) | Bug fixes; the API surface itself is generated from the control plane spec |
 | `capybench` | Provider adapters and reproducible published results (see its own `CONTRIBUTING.md`) |
 
 For the closed repositories, the useful contribution is a good issue: a reproduction, a

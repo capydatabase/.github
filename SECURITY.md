@@ -3,7 +3,7 @@
 CapyDB runs other people's production databases. Vulnerability reports are welcome and
 taken seriously.
 
-This policy applies to every repository in the `capy-base` organization and to the hosted
+This policy applies to every repository in the `capydatabase` organization and to the hosted
 service, unless a repository publishes its own `SECURITY.md`.
 
 ## Reporting a vulnerability
@@ -13,7 +13,7 @@ service, unless a repository publishes its own `SECURITY.md`.
 Preferred channel — GitHub private vulnerability reporting, on any public repository in
 this org:
 
-1. Open the repository (for example [`capyrls`](https://github.com/capy-base/capyrls))
+1. Open the repository (for example [`capyrls`](https://github.com/capydatabase/capyrls))
 2. **Security** → **Report a vulnerability**
 
 If the affected component has no public repository, or you would rather not use GitHub,
@@ -65,6 +65,6 @@ We will not pursue legal action against research conducted in good faith under t
 
 ## Secrets in a repository
 
-If you find a live credential in any `capy-base` repository or package, report it through
+If you find a live credential in any `capydatabase` repository or package, report it through
 the channels above rather than opening an issue or a PR that references it. Say where it
 is; do not include the value.

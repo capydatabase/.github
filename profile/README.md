@@ -103,21 +103,21 @@ The platform is closed source. The tools that stand on their own are not.
 
 | | |
 |---|---|
-| [**`capyrls`**](https://github.com/capy-base/capyrls) | Convert Supabase row-level-security policies to portable, vanilla PostgreSQL — RDS, self-hosted, anywhere. MIT. |
-| [**`capydbclient`**](https://github.com/capy-base/capydbclient) | Go API client for the CapyDB control plane. |
+| [**`capyrls`**](https://github.com/capydatabase/capyrls) | Convert Supabase row-level-security policies to portable, vanilla PostgreSQL — RDS, self-hosted, anywhere. MIT. |
+| [**`capydbclient`**](https://github.com/capydatabase/capydbclient) | Go API client for the CapyDB control plane. |
 | **`capybench`** | Provider-neutral benchmark harness for managed Postgres: throughput, noisy neighbors, cold start, restore RTO. MIT, opening up soon. |
 
 <div align="center">
 
-[![Contributors](https://img.shields.io/github/contributors/capy-base/capyrls.svg?style=flat-square&logo=github)](https://github.com/capy-base/capyrls/graphs/contributors)
-[![Issues](https://img.shields.io/github/issues/capy-base/capyrls.svg?style=flat-square&logo=github)](https://github.com/capy-base/capyrls/issues)
-[![License](https://img.shields.io/github/license/capy-base/capyrls.svg?style=flat-square)](https://github.com/capy-base/capyrls/blob/main/LICENSE)
+[![Contributors](https://img.shields.io/github/contributors/capydatabase/capyrls.svg?style=flat-square&logo=github)](https://github.com/capydatabase/capyrls/graphs/contributors)
+[![Issues](https://img.shields.io/github/issues/capydatabase/capyrls.svg?style=flat-square&logo=github)](https://github.com/capydatabase/capyrls/issues)
+[![License](https://img.shields.io/github/license/capydatabase/capyrls.svg?style=flat-square)](https://github.com/capydatabase/capyrls/blob/main/LICENSE)
 
 </div>
 
 Found a bug in a published package, or something that looks like a security problem?
-[`CONTRIBUTING.md`](https://github.com/capy-base/.github/blob/main/CONTRIBUTING.md) ·
-[`SECURITY.md`](https://github.com/capy-base/.github/blob/main/SECURITY.md)
+[`CONTRIBUTING.md`](https://github.com/capydatabase/.github/blob/main/CONTRIBUTING.md) ·
+[`SECURITY.md`](https://github.com/capydatabase/.github/blob/main/SECURITY.md)
 
 ---
 
