@@ -25,7 +25,7 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
 
       # Only commits introduced by this push or PR are linted. History predating the convention
       # is never re-checked, so this can never fail on commits nobody is adding right now.
@@ -69,8 +69,8 @@ jobs:
           # alike - checks against the same commitlint. Rules come from .commitlintrc.yml.
           lint() {
             npx --yes \
-              -p @commitlint/cli@21.2.2 \
-              -p @commitlint/config-conventional@21.2.2 \
+              -p @commitlint/cli@21.2.4 \
+              -p @commitlint/config-conventional@21.2.4 \
               commitlint "$@"
           }
           if [ -z "$FROM" ]; then
