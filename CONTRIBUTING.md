@@ -10,7 +10,7 @@ source. The parts we intend to be genuinely useful on their own are not:
 
 | Repository | What lands well |
 |---|---|
-| [`capyrls`](https://github.com/capydatabase/capyrls) | Supabase RLS constructs we don't convert yet, faithfulness fixes, test cases from real policy sets |
+| [`capyrls`](https://github.com/capydatabase/capyrls) | Supabase RLS constructs we don't convert yet, faithfulness fixes |
 | [`capydbclient`](https://github.com/capydatabase/capydbclient) | Bug fixes; the API surface itself is generated from the control plane spec |
 | `capybench` | Provider adapters and reproducible published results (see its own `CONTRIBUTING.md`) |
 
@@ -32,7 +32,6 @@ Small, obvious fixes — a bad regex, a broken doc link, an off-by-one — just 
 ## Ground rules
 
 - **One change per PR.** Every changed line should trace back to the stated purpose.
-- **Tests come with the change.** For a bug fix, write the failing test first.
 - **No version churn.** Don't bump dependencies as a side effect of an unrelated fix, and
   never downgrade a language, tool, or library to make something pass.
 - **Match the surrounding code.** Its style wins over your preference, including comment
@@ -47,9 +46,9 @@ gets you the right ones. Broad strokes:
 
 | Stack | Tooling |
 |---|---|
-| Go | `go test ./...`, `golangci-lint run` |
+| Go | `golangci-lint run` |
 | TypeScript | pnpm, `tsgo` for typecheck, **oxlint / oxfmt** — not ESLint or Prettier |
-| Python | uv, ruff, pytest |
+| Python | uv, ruff |
 
 Run the repository's own `make check` / `pnpm lint && pnpm typecheck` / `uv run ruff check`
 before pushing. CI runs the same commands and is not a substitute for running them.
